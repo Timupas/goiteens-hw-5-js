@@ -1,0 +1,88 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    gap: 16px;
+    max-width: 1246px;
+    margin: 0 auto;
+    padding: 120px 15px;
+    /* outline: 1px solid red; */
+    transition: 500ms;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.red {
+    color: rgb(255, 0, 0);
+}
+
+.green {
+    color: rgb(0, 206, 0);
+}
+
+.naticni {
+    font-size: 46px;
+    font-weight: 900;
+}
+
+.stan {
+
+}
+
+.vipdovid {
+
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.pidkazka-btn, .onoviti-btn {
+    width: auto;
+    margin: 0;
+    outline: none;
+    border: none;
+    background-color: rgb(243, 102, 77);   
+    padding: 16px 32px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    transition: 250ms;
+}
+
+.pidkazka-btn:hover, .onoviti-btn:hover {
+    outline: none;
+    border: none;
+    border-radius: 16px;
+    opacity: .8;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 10px) {
+  .container {
+    padding: 36px 15px;
+  }
+}
+
+@media screen and (min-width: 362px) {
+  .container {
+    width: 362px;
+    padding: 50px 15px;
+  }
+}
+
+@media screen and (min-width: 728px) {
+  .container {
+    width: 728px;
+    padding: 120px 15px;
+  }
+}
+
+@media screen and (min-width: 1246px) {
+  .container {
+    width: 1246px;
+  }
+}

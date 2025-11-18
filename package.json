@@ -1,0 +1,27 @@
+{
+  "name": "goiteens-hw-5",
+  "version": "1.0.0",
+  "description": "",
+  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /goiteens-hw-5/",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Timupas/goiteens-hw-5-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Timupas/goiteens-hw-5-js/issues"
+  },
+  "homepage": "https://github.com/Timupas/goiteens-hw-5-js#readme",
+  "devDependencies": {
+    "@pnotify/core": "^5.2.0"
+  }
+}
